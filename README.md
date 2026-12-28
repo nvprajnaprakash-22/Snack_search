@@ -1,4 +1,4 @@
-\# SnackSearch
+# SnackSearch
 
 
 
@@ -6,17 +6,17 @@ A from-scratch Bag-of-Words vector search engine built in Python using NumPy and
 
 
 
-\## Features
+## Features
 
-\- \*\*Custom Tokenizer:\*\* Lowercase normalization, punctuation stripping, and regex stopword filtering.
+- **Custom Tokenizer:** Lowercase normalization, punctuation stripping, and regex stopword filtering.
 
-\- \*\*Vector Encoding:\*\* Binary Bag-of-Words matrix constructed dynamically from the dataset vocabulary.
+- **Vector Encoding:** Binary Bag-of-Words matrix constructed dynamically from the dataset vocabulary.
 
-\- \*\*Fast Scoring:\*\* Dot-product similarity scoring via NumPy matrix multiplication (`matrix @ query\_vec`).
+- **Fast Scoring:** Dot-product similarity scoring via NumPy matrix multiplication (`matrix @ query\_vec`).
 
 
 
-\## Usage
+## Usage
 
 ```bash
 
