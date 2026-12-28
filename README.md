@@ -22,5 +22,5 @@ A from-scratch Bag-of-Words vector search engine built in Python using NumPy and
 
 pip install numpy pandas
 
-python snacks\_search.py
+python snacks_search.py
 
